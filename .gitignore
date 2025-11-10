@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Publish
+.publish/
+*.pubxml
+*.Publish.xml
+
+# ASP.NET / .NET Core
+appsettings.Development.json
+.env
+
+# Outros
+*.log
